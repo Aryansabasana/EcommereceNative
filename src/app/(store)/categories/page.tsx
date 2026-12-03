@@ -1,12 +1,12 @@
 
 import Link from "next/link";
-import Navigation from "@/components/Navigation";
+
 
 export default function CategoriesPage() {
   return (
     <main className="min-h-screen bg-[#faf9f6] px-8 py-16">
       <div className="mx-auto max-w-7xl px-6 py-4">
-  <Navigation />
+  
 </div>
       <div className="mx-auto max-w-6xl">
         <h1 className="text-4xl font-bold">Product Categories</h1>

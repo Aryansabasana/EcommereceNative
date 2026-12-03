@@ -1,12 +1,12 @@
 
 import Image from "next/image";
-import Navigation from "@/components/Navigation";
+
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#faf9f6] text-[#242424]">
       <div className="mx-auto max-w-7xl px-6 py-4">
-        <Navigation />
+        
       </div>
       {/* Hero Section */}
       <section className="mx-auto flex max-w-7xl flex-col items-center gap-12 px-6 py-20 md:flex-row md:px-12">

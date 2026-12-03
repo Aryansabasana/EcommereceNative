@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import Navigation from "@/components/Navigation";
+
 
 export default function ContactPage() {
     const router = useRouter();
@@ -14,7 +14,7 @@ export default function ContactPage() {
     return (
         <main className="min-h-screen bg-[#faf9f6] px-8 py-16 text-[#242424]">
             <div className="mx-auto max-w-4xl">
-                <Navigation />
+                
 
                 <h1 className="mt-8 text-4xl font-bold">
                     Contact Us
